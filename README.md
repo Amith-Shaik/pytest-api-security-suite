@@ -1,5 +1,7 @@
 # Pytest REST API & Security Testing Suite
 
+[https://github.com/Amith-Shaik/pytest-api-security-suite/actions/workflows/tests.yml/badge.svg]
+
 An automated REST API testing framework built with **Python**, **Pytest**, and **Requests**. The suite validates HTTP status codes, response headers, endpoint latency SLAs, JSON schema integrity, CRUD operations, and negative error handling (`404` without `5xx` leaks) against the public [JSONPlaceholder](https://jsonplaceholder.typicode.com/) REST API.
 
 ## Test Execution Results
